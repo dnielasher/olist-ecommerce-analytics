@@ -1,0 +1,15 @@
+# data: the raw Olist CSV files are not included in this repository
+data/*.csv
+*.csv
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# never commit credentials
+.env
+*credentials*.json
+*service-account*.json
+*key*.json
