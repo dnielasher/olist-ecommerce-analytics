@@ -2,7 +2,7 @@
 
 An end-to-end analysis of a Brazilian online marketplace, built with BigQuery, Python (Google Colab) and Looker Studio. The question behind most of the work: **where does the marketplace lose customer satisfaction, and what does that cost it in repeat business?**
 
-**Live dashboard:** https://datastudio.google.com/reporting/4186d892-bd76-4e3e-8720-29e1f618a99a
+**Live dashboard:** https://datastudio.google.com/reporting/2a149143-78e5-4509-819d-50a034a80116
 
 ![Executive overview](docs/images/dashboard_page1.png)
 
